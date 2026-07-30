@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17110c">
+  <meta name="description" content="Yükselin Antep Mutfağı dijital QR menüsü">
+  <title>Yükselin Antep Mutfağı | QR Menü</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Yükselin Antep Mutfağı logosu">
+        <div>
+          <strong>Yükselin</strong>
+          <span>Antep Mutfağı</span>
+        </div>
+      </div>
+      <button id="themeBtn" class="icon-btn" aria-label="Tema değiştir">☾</button>
+    </nav>
+
+    <div class="hero-content">
+      <span class="eyebrow">Gelenekten geleceğe lezzet</span>
+      <h1>Yeni Nesil<br><em>QR Menü</em></h1>
+      <p>Gaziantep mutfağının seçkin tatlarını hızlı, şık ve mobil uyumlu bir deneyimle keşfedin.</p>
+      <a class="primary-btn" href="#menu">Menüyü İncele</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="tools" id="menu">
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Yemek ara...">
+      </div>
+      <div id="categories" class="categories"></div>
+    </section>
+
+    <section class="section-head">
+      <div>
+        <span class="eyebrow">Şefin seçkisi</span>
+        <h2>Menümüz</h2>
+      </div>
+      <span id="resultCount" class="count"></span>
+    </section>
+
+    <section id="menuGrid" class="menu-grid"></section>
+
+    <section class="info-card">
+      <div>
+        <span class="eyebrow">Sipariş & Bilgi</span>
+        <h2>Size nasıl yardımcı olalım?</h2>
+        <p>Rezervasyon, toplu sipariş ve özel organizasyonlar için WhatsApp üzerinden iletişime geçebilirsiniz.</p>
+      </div>
+      <a class="whatsapp-btn" href="https://wa.me/905334645713?text=Merhaba%20Yükselin%20Antep%20Mutfağı" target="_blank" rel="noopener">
+        WhatsApp'tan Yaz
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo.svg" alt="">
+    <p>© 2026 Yükselin Antep Mutfağı</p>
+    <small>QR Menü tasarımı: Velora Studio</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
